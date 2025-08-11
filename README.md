@@ -1,4 +1,4 @@
-![ui-library-banner-image.png](./docs/images/ui-library-banner-image.png)
+xxxxxx![ui-library-banner-image.png](./docs/images/ui-library-banner-image.png)
 
 # Azure Communication Services UI Library
 
